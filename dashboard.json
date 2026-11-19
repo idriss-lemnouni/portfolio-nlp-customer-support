@@ -1,0 +1,12 @@
+{
+  "title": "Banking77 intent diagnostics",
+  "subtitle": "Inspect the held-out precision, recall and support across intents.",
+  "input": "intents.csv",
+  "x": "intent",
+  "values": {
+    "f1-score": "F1 score",
+    "recall": "Recall",
+    "precision": "Precision",
+    "support": "Held-out queries"
+  }
+}

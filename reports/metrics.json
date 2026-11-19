@@ -1,0 +1,28 @@
+{
+  "model": "Word + character TF-IDF",
+  "training_rows": 7999,
+  "validation_rows": 2000,
+  "retained_official_test": 3072,
+  "validation_macro_f1": {
+    "Majority": 0.0004843047041280604,
+    "Word TF-IDF": 0.8725623359993327,
+    "Word + character TF-IDF": 0.8962198502523899
+  },
+  "models": {
+    "Majority": {
+      "macro_f1": 0.0003338563749874804,
+      "accuracy": 0.013020833333333334
+    },
+    "Word TF-IDF": {
+      "macro_f1": 0.8779771330276844,
+      "accuracy": 0.8779296875
+    },
+    "Word + character TF-IDF": {
+      "macro_f1": 0.9027629488231762,
+      "accuracy": 0.9026692708333334
+    }
+  },
+  "validation_margin_threshold": 0.43835633633157045,
+  "routed_coverage": 0.853515625,
+  "routed_accuracy": 0.9641495041952708
+}
